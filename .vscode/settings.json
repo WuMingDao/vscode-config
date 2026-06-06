@@ -1,0 +1,280 @@
+{
+  "svelte.enable-ts-plugin": true,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "name": "One Dark italic",
+        "scope": [
+          "comment",
+          "entity.other.attribute-name",
+          "keyword",
+          "markup.underline.link",
+          "storage.modifier",
+          "storage.type",
+          "string.url",
+          "variable.language.super",
+          "variable.language.this",
+        ],
+        "settings": {
+          "fontStyle": "italic",
+        },
+      },
+      {
+        "name": "One Dark italic reset",
+        "scope": [
+          "keyword.operator",
+          "keyword.other.type",
+          "storage.modifier.import",
+          "storage.modifier.package",
+          "storage.type.built-in",
+          "storage.type.function.arrow",
+          "storage.type.generic",
+          "storage.type.java",
+          "storage.type.primitive",
+        ],
+        "settings": {
+          "fontStyle": "",
+        },
+      },
+    ],
+  },
+  "editor.formatOnSave": true,
+  "remote.downloadExtensionsLocally": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "workbench.colorTheme": "One Dark Pro",
+  "claudeCode.preferredLocation": "panel",
+  "workbench.iconTheme": "vscode-icons",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.formatOnPaste": true,
+  "workbench.startupEditor": "none",
+  "chatgpt.runCodexInWindowsSubsystemForLinux": true,
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.fontLigatures.enabled": true,
+  "editor.fontSize": 16,
+  "remote.autoForwardPortsSource": "hybrid",
+  "files.autoSave": "onFocusChange",
+  "git.autofetch": true,
+  "diffEditor.renderSideBySide": false,
+  "claudeCode.selectedModel": "opus[1m]",
+  "terminal.integrated.fontFamily": "Hack Nerd Font",
+  "background.enabled": true,
+  "background.fullscreen": {
+  
+    "images": [
+      "file:///C://Project/my-vscode-backgroud-settings/Between Two Worlds - Let’s Lament.jpg",
+    ],
+    "opacity": 0.06,
+    "size": "cover",
+    "position": "center",
+    "interval": 0,
+    "random": false,
+  },
+  "vscode_custom_css.imports": [
+    "file:///C://Project/my-vscode-backgroud-settings/vscodecustom.css",
+    // "file:///C://Project/my-vscode-backgroud-settings/vscodecustom.js",
+  ],
+  "vscode-highlight-text.rules": {
+    "vue|react|typescript": {
+      "light": {
+        "purple": {
+          "match": ["v-if", "v-else-if", "v-else"],
+          "before": {
+            "contentText": "✨",
+          },
+        },
+        "#B392F0": ["v-for"],
+        "#FFC83D": [
+          "<template\\s+(\\#[^\\s\\/>=]+)",
+          "\\s+(v-bind)",
+          "\\s+(v-once)",
+          "\\s+(v-on)",
+          "\\s+(v-slot:[^>\\s\\/>]+)",
+          "\\s+(v-html)",
+          "\\s+(v-text)",
+        ],
+        "rgb(99, 102, 241)": [":(is)="],
+        "rgb(110,231,183)": [
+          "(defineProps)[<\\(]",
+          "(defineOptions)[<\\(]",
+          "(defineEmits)[<\\(]",
+          "(defineExpose)[<\\(]",
+        ],
+      },
+      "dark": {
+        "#fae88e": {
+          "match": ["^\\s*(?:export)?\\s*(type)\\s+", "^\\s*(?:export)?\\s*(interface)\\s+"],
+          "color": "transparent",
+          "background": "linear-gradient( 135deg, #3B2667 10%, #BC78EC 100%) text;",
+        },
+        "#d798da": {
+          "match": ["(?:=|^)(export|export default)?\\s*(function) +(\\w*)"],
+          "matchCss": [
+            {
+              "color": "transparent",
+              "background": "linear-gradient( 135deg, #3B2667 10%, #BC78EC 100%) text;",
+            },
+            {
+              "color": "transparent",
+              "background": "linear-gradient( 135deg, #81FFEF 10%, #F067B4 100%) text;",
+            },
+            {
+              "color": "transparent",
+              "background": " linear-gradient( 135deg, #FFD26F 10%, #3677FF 100%) text;",
+              "borderRadius": "8px",
+            },
+          ],
+        },
+        "#d9ceff": {
+          "match": [["^\\s*import\\s.*\\sfrom (['\"][^\\.~'\"][^\"']+['\"])", "gm"]],
+        },
+        "#c7fff9": {
+          "match": ["^\\s*import\\s.*\\sfrom (['\"][\\.~/][^\"']+['\"])"],
+        },
+        "#cfe9c9": {
+          "match": ["^\\s*import\\s+(['\"][^\"']+['\"])"],
+        },
+        "purple": {
+          "match": ["\\s(v-else-if)=", "\\s(v-if)=", "\\s(v-else)\\s"],
+          "before": {
+            "contentText": "✨",
+          },
+          "color": "transparent",
+          "background": " linear-gradient( 135deg, #FDD819 10%, #E80505 100%) text;",
+        },
+        "#B392F0": {
+          "match": ["\\s+(v-for)="],
+          "color": "transparent",
+          "background": " linear-gradient( 135deg, #FFF886 10%, #F072B6 100%) text;",
+        },
+        "#FFC83D": [
+          "<template\\s+(\\#[^\\s\\/>=]+)",
+          "\\s+(v-bind)",
+          "\\s+(v-once)",
+          "\\s+(v-on)",
+          "(v-slot:[^>\\s\\/>]+)",
+          "\\s+(v-html)",
+          "\\s+(v-text)",
+        ],
+        "rgb(99, 102, 241)": {
+          "match": ["(:is)="],
+          "ignoreReg": ["`[^`]*`"],
+        },
+        "#8589cf": [
+          "(defineProps)[<\\(]",
+          "(defineOptions)[<\\(]",
+          "(defineEmits)[<\\(]",
+          "(defineExpose)[<\\(]",
+        ],
+        "#174e3a": ["<(template)[^>]*>", "</(template)>"],
+        "#4d4c87": ["<(script)[^>]*>", "</(script)>"],
+        "#724485": ["<(style)[^>]*>", "</(style)>"],
+        "id": {
+          "match": ["\\s+(id)="],
+          "before": {
+            "contentText": "🆔",
+          },
+        },
+        "key": {
+          "match": ["\\s+(key)="],
+          "before": {
+            "contentText": "🫧",
+          },
+        },
+        "#f08b47": ["// TODO:.*"],
+        "#c41f0a": ["// IMPORTANT:.*"],
+        "#6c09ce": ["<script.*lang=\"(\\w+)\">"],
+        "#10b2ca": {
+          "match": ["^\\s*//\\s*([0-9]+[.)、])"],
+        },
+        "#a58e92": {
+          "match": ["^\\s*//([^\u4e00-\u9fa5\\n]*([\u4e00-\u9fa5]+))+"],
+        },
+        "#6d6d6d": {
+          "match": ["(<!--[\\s\\S]*?-->)", "^\\s*(//[^\\n]*)"],
+        },
+      },
+    },
+    "markdown": {
+      "light": {
+        "#49baff": {
+          "match": ["^# .*"],
+        },
+        "#b5e3ff": {
+          "match": ["^## .*"],
+        },
+        "#edf8ff": {
+          "match": ["^### .*"],
+        },
+      },
+      "dark": {
+        "#49baff": {
+          "match": ["(\\[)([^\\]]*)(\\])\\s*\\(([^)]*)\\)"],
+          "colors": ["#b5e3ff", "#0777ff", "#b5e3ff", "#43e599"],
+        },
+        "#9f75ff": {
+          "match": ["^# .*"],
+        },
+        "#bea6ff": {
+          "match": ["^## .*"],
+        },
+        "#d9ceff": {
+          "match": ["^### .*"],
+        },
+        "#8fffe3": {
+          "match": ["[^`]?\\`([^`]*)\\`"],
+          "ignoreReg": ["```([^`])+```"],
+        },
+        "#b0ffcc": {
+          "match": ["\\*+([^\\*]*)\\*+"],
+        },
+        "#0065fb": {
+          "match": ["\"(?:http|\\.?/)[^\"]*\""],
+        },
+        "#111": {
+          "match": ["\\s+([a-zA-Z]+)(=)\"([^\"]*)\""],
+          "colors": ["#b5e3ff", "#145b57", "#51a6bf", "#43e599"],
+        },
+        "#ffbe6c": {
+          "match": ["^\\s*<([a-zA-Z]+)\\s+", "</([a-zA-Z]+)>"],
+        },
+        "#e48d85": {
+          "match": ["^\\s*\\-\\s+(.*)"],
+        },
+        "#fef1f8": {
+          "match": ["[a-zA-z]+"],
+          "ignoreReg": ["```([^`])+```"],
+        },
+        "#e5e8ff": {
+          "match": ["\\d+"],
+          "ignoreReg": ["```([^`])+```"],
+        },
+      },
+    },
+    "plaintext": {
+      "dark": {
+        "red": ["nihao"],
+      },
+    },
+  },
+  "explorer.compactFolders": false,
+  "editor.smoothScrolling": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.layoutControl.enabled": false,
+  "workbench.secondarySideBar.defaultVisibility": "visible",
+  "oxc.enable.oxfmt": true,
+  "vsicons.dontShowNewVersionMessage": true,
+  "markdown-preview-enhanced.codeBlockTheme": "one-dark.css",
+  "markdown-preview-enhanced.previewTheme": "vscode.css",
+  "vsicons.associations.fileDefault.file": null,
+  "vsicons.presets.nestjs": true,
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "top",
+  "workbench.tips.enabled": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off",
+  },
+}
