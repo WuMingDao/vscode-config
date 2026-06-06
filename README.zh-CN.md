@@ -2,8 +2,6 @@
 
 一套 VSCode 配置方案，让你的编辑器**更漂亮、色彩更丰富、代码更易读**。如果你看腻了默认界面，这份指南可以帮你把 VSCode 变成真正属于你自己的开发环境。
 
-![预览截图](image.png)
-
 > ⚠️ **开始之前**：部分配置涉及自定义 CSS 注入和背景图片。如果你不想动编辑器核心文件，也可以只使用简单部分（One Dark Pro 主题、图标和语法高亮规则）。
 
 ---
@@ -36,6 +34,8 @@
 
 ![设置截图](image.png)
 
+![alt text](image-2.png)
+
 ```json
 "background.enabled": true,
 "background.fullscreen": {
@@ -57,7 +57,8 @@
 ### 2. Custom CSS & JS Loader（自定义样式加载器）
 
 这个插件让 VSCode 加载你自己写的 CSS 文件，从而修改那些普通设置无法改变的界面样式——比如欢迎页、标签栏、标题栏等。
-
+![alt text](image-1.png)
+![alt text](image-3.png)
 **第 1 步：** 在 `settings.json` 中添加以下配置：
 
 ```json
@@ -173,6 +174,8 @@
 
 这个插件给你的代码增加**额外的颜色、渐变效果和 emoji 图标**。让你一眼就能认出 Vue 指令、import 语句、类型定义和注释。
 
+![alt text](image-4.png)
+![alt text](image-5.png)
 把下面的配置添加到 `settings.json` 中：
 
 ```json
